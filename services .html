@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Services - Emergency Help Portal</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="./style .css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-wrapper">
+                <div class="logo-area">
+                    <div class="logo-icon">
+                        <i class="fas fa-first-aid"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1 class="logo-title">Emergency<span class="highlight">Help</span>Portal</h1>
+                        <p class="logo-tagline">Immediate Assistance • 24/7 Support</p>
+                    </div>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="./index .html" class="nav-link">Home</a></li>
+                        <li class="nav-spacer">|</li>
+                        <li class="nav-item"><a href="./services .html" class="nav-link active">Services</a></li>
+                        <li class="nav-spacer">|</li>
+                        <li class="nav-item"><a href="./contact .html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <button class="emergency-btn">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>Emergency: 112</span>
+                </button>
+                
+                <button class="mobile-menu-btn" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Hero -->
+    <section class="services-hero">
+        <div class="container">
+            <div class="services-hero-content">
+                <h1 class="services-hero-title">Emergency Services Directory</h1>
+                <p class="services-hero-subtitle">Comprehensive emergency response services for various critical situations</p>
+                <p class="services-hero-description">Explore our detailed emergency services, response protocols, and step-by-step guidance for different types of emergencies. Each service includes specific contact numbers, response times, and actionable instructions.</p>
+                
+                <div class="services-quick-nav">
+                    <a href="#medical" class="service-nav-btn">
+                        <i class="fas fa-ambulance"></i> Medical
+                    </a>
+                    <a href="#fire" class="service-nav-btn">
+                        <i class="fas fa-fire"></i> Fire
+                    </a>
+                    <a href="#police" class="service-nav-btn">
+                        <i class="fas fa-shield-alt"></i> Police
+                    </a>
+                    <a href="#disaster" class="service-nav-btn">
+                        <i class="fas fa-house-damage"></i> Disaster
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medical Emergency Service -->
+    <section class="service-detail-section" id="medical">
+        <div class="container">
+            <div class="service-detail-header">
+                <div class="service-icon-large">
+                    <i class="fas fa-ambulance"></i>
+                </div>
+                <div class="service-header-text">
+                    <h2 class="service-detail-title">Medical Emergency Services</h2>
+                    <p class="service-detail-subtitle">Immediate medical assistance and ambulance services</p>
+                    <div class="service-emergency-number">
+                        <i class="fas fa-phone"></i>
+                        <span>Emergency: 108</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-detail-content">
+                <div class="service-description">
+                    <h3>Service Overview</h3>
+                    <p>Our medical emergency services provide rapid response to health crises with trained paramedics, fully equipped ambulances, and coordination with nearby hospitals. We ensure immediate medical attention during critical health situations.</p>
+                    
+                    <h3>Key Features</h3>
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>24/7 Ambulance Dispatch</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Advanced Life Support</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Hospital Coordination</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>First Aid Guidance</span>
+                        </div>
+                    </div>
+                    
+                    <h3>Response Protocol</h3>
+                    <ol class="protocol-list">
+                        <li>Call 108 and provide location details</li>
+                        <li>Describe the medical emergency clearly</li>
+                        <li>Follow telephonic first aid instructions</li>
+                        <li>Prepare for ambulance arrival</li>
+                        <li>Provide patient medical history if available</li>
+                    </ol>
+                </div>
+                
+                <div class="service-contact-card">
+                    <h3>Immediate Contact</h3>
+                    <div class="contact-numbers">
+                        <div class="contact-item">
+                            <strong>Ambulance:</strong> 108
+                        </div>
+                        <div class="contact-item">
+                            <strong>Emergency Helpline:</strong> 112
+                        </div>
+                        <div class="contact-item">
+                            <strong>Poison Control:</strong> 1800-111-111
+                        </div>
+                    </div>
+                    <button class="emergency-call-btn">
+                        <i class="fas fa-phone"></i> Call 108 Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fire Emergency Service -->
+    <section class="service-detail-section" id="fire">
+        <div class="container">
+            <div class="service-detail-header">
+                <div class="service-icon-large">
+                    <i class="fas fa-fire-extinguisher"></i>
+                </div>
+                <div class="service-header-text">
+                    <h2 class="service-detail-title">Fire Emergency Services</h2>
+                    <p class="service-detail-subtitle">Firefighting and rescue operations</p>
+                    <div class="service-emergency-number">
+                        <i class="fas fa-phone"></i>
+                        <span>Emergency: 101</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-detail-content">
+                <div class="service-description">
+                    <h3>Service Overview</h3>
+                    <p>Our fire emergency services provide immediate response to fire incidents with trained firefighters, modern equipment, and evacuation support. We handle residential, commercial, and industrial fire emergencies.</p>
+                    
+                    <h3>Key Features</h3>
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Rapid Response Teams</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Modern Firefighting Equipment</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Rescue Operations</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Fire Safety Inspections</span>
+                        </div>
+                    </div>
+                    
+                    <h3>Emergency Instructions</h3>
+                    <ol class="protocol-list">
+                        <li>Evacuate immediately if safe to do so</li>
+                        <li>Call 101 and provide exact location</li>
+                        <li>Use fire extinguisher only if trained</li>
+                        <li>Stay low to avoid smoke inhalation</li>
+                        <li>Do not use elevators during fire</li>
+                    </ol>
+                </div>
+                
+                <div class="service-contact-card">
+                    <h3>Immediate Contact</h3>
+                    <div class="contact-numbers">
+                        <div class="contact-item">
+                            <strong>Fire Department:</strong> 101
+                        </div>
+                        <div class="contact-item">
+                            <strong>Disaster Management:</strong> 108
+                        </div>
+                        <div class="contact-item">
+                            <strong>Fire Control Room:</strong> 1010 (Local)
+                        </div>
+                    </div>
+                    <button class="emergency-call-btn">
+                        <i class="fas fa-phone"></i> Call 101 Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Police Emergency Service -->
+    <section class="service-detail-section" id="police">
+        <div class="container">
+            <div class="service-detail-header">
+                <div class="service-icon-large">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="service-header-text">
+                    <h2 class="service-detail-title">Police Assistance Services</h2>
+                    <p class="service-detail-subtitle">Law enforcement and public safety</p>
+                    <div class="service-emergency-number">
+                        <i class="fas fa-phone"></i>
+                        <span>Emergency: 100</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-detail-content">
+                <div class="service-description">
+                    <h3>Service Overview</h3>
+                    <p>Our police assistance services provide immediate response to security threats, crimes, and law enforcement needs. We coordinate with local police stations and dispatch patrol vehicles for rapid response.</p>
+                    
+                    <h3>Key Features</h3>
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Patrol Vehicle Dispatch</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Crime Investigation</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Traffic Control</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Safety Escorts</span>
+                        </div>
+                    </div>
+                    
+                    <h3>When to Call Police</h3>
+                    <ul class="protocol-list">
+                        <li>Crime in progress or just occurred</li>
+                        <li>Suspicious activities or persons</li>
+                        <li>Traffic accidents with injuries</li>
+                        <li>Domestic violence situations</li>
+                        <li>Missing persons reports</li>
+                    </ul>
+                </div>
+                
+                <div class="service-contact-card">
+                    <h3>Immediate Contact</h3>
+                    <div class="contact-numbers">
+                        <div class="contact-item">
+                            <strong>Police Emergency:</strong> 100
+                        </div>
+                        <div class="contact-item">
+                            <strong>Women's Helpline:</strong> 1091
+                        </div>
+                        <div class="contact-item">
+                            <strong>Child Helpline:</strong> 1098
+                        </div>
+                    </div>
+                    <button class="emergency-call-btn">
+                        <i class="fas fa-phone"></i> Call 100 Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services -->
+    <section class="additional-services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Additional Emergency Services</h2>
+                <p class="section-subtitle">Specialized emergency support services</p>
+            </div>
+            
+            <div class="additional-grid">
+                <div class="additional-card">
+                    <div class="additional-icon">
+                        <i class="fas fa-house-damage"></i>
+                    </div>
+                    <h3>Disaster Management</h3>
+                    <p>Coordination during natural disasters like earthquakes, floods, and cyclones.</p>
+                    <div class="additional-contact">Helpline: 108</div>
+                </div>
+                
+                <div class="additional-card">
+                    <div class="additional-icon">
+                        <i class="fas fa-car-crash"></i>
+                    </div>
+                    <h3>Road Accident</h3>
+                    <p>Immediate response to road accidents with medical and police coordination.</p>
+                    <div class="additional-contact">Helpline: 1073</div>
+                </div>
+                
+                <div class="additional-card">
+                    <div class="additional-icon">
+                        <i class="fas fa-gas-pump"></i>
+                    </div>
+                    <h3>Gas Leak Emergency</h3>
+                    <p>Response to gas leaks and related emergencies with specialized teams.</p>
+                    <div class="additional-contact">Helpline: 1906</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Tips -->
+    <section class="service-tips">
+        <div class="container">
+            <div class="tips-header">
+                <h2>Emergency Service Tips</h2>
+                <p>Important information for effective emergency response</p>
+            </div>
+            
+            <div class="tips-content">
+                <div class="tip-card">
+                    <h3><i class="fas fa-lightbulb"></i> Before Calling</h3>
+                    <ul>
+                        <li>Stay calm and assess the situation</li>
+                        <li>Ensure your own safety first</li>
+                        <li>Note exact location details</li>
+                        <li>Gather essential information</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-card">
+                    <h3><i class="fas fa-comment-alt"></i> During Call</h3>
+                    <ul>
+                        <li>Speak clearly and slowly</li>
+                        <li>Provide exact location</li>
+                        <li>Describe the emergency type</li>
+                        <li>Follow operator instructions</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-card">
+                    <h3><i class="fas fa-user-check"></i> After Call</h3>
+                    <ul>
+                        <li>Keep phone line clear</li>
+                        <li>Wait at safe location</li>
+                        <li>Guide emergency vehicles</li>
+                        <li>Provide updates if needed</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-first-aid"></i>
+                        <h3>Emergency<span>Help</span>Portal</h3>
+                    </div>
+                    <p class="footer-description">Comprehensive emergency services directory providing immediate access to critical assistance during emergencies.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Emergency Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#medical"><i class="fas fa-chevron-right"></i> Medical Emergency</a></li>
+                        <li><a href="#fire"><i class="fas fa-chevron-right"></i> Fire Emergency</a></li>
+                        <li><a href="#police"><i class="fas fa-chevron-right"></i> Police Assistance</a></li>
+                        <li><a href="#disaster"><i class="fas fa-chevron-right"></i> Disaster Management</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Access</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-ambulance"></i> Ambulance: 108</li>
+                        <li><i class="fas fa-fire"></i> Fire: 101</li>
+                        <li><i class="fas fa-shield-alt"></i> Police: 100</li>
+                        <li><i class="fas fa-phone-alt"></i> Emergency: 112</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Emergency Help Portal. All rights reserved. | Professional Emergency Services Directory</p>
+                <p class="disclaimer">This website provides emergency information. In actual emergencies, always contact official emergency services immediately.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Emergency Floating Button -->
+    <div class="emergency-float">
+        <button class="float-btn">
+            <i class="fas fa-plus"></i>
+        </button>
+        <div class="float-menu">
+            <a href="tel:108" class="float-item">
+                <i class="fas fa-ambulance"></i>
+                <span>Ambulance</span>
+            </a>
+            <a href="tel:101" class="float-item">
+                <i class="fas fa-fire"></i>
+                <span>Fire</span>
+            </a>
+            <a href="tel:100" class="float-item">
+                <i class="fas fa-shield-alt"></i>
+                <span>Police</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="./emergencyportal .js"></script>
+</body>
+</html>

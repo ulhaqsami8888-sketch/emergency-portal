@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Emergency Services - Emergency Help Portal</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="./style .css">
+    <link rel="stylesheet" href="./contact .css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-wrapper">
+                <div class="logo-area">
+                    <div class="logo-icon">
+                        <i class="fas fa-first-aid"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1 class="logo-title">Emergency<span class="highlight">Help</span>Portal</h1>
+                        <p class="logo-tagline">Immediate Assistance • 24/7 Support</p>
+                    </div>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="./index .html" class="nav-link">Home</a></li>
+                        <li class="nav-spacer">|</li>
+                        <li class="nav-item"><a href="./contact .html" class="nav-link">Services</a></li>
+                        <li class="nav-spacer">|</li>
+                        <li class="nav-item"><a href="./services .html" class="nav-link active">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <button class="emergency-btn">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>Emergency: 112</span>
+                </button>
+                
+                <button class="mobile-menu-btn" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero-section">
+        <div class="container">
+            <div class="contact-hero-content">
+                <h1 class="contact-hero-title">Contact Emergency Services</h1>
+                <p class="contact-hero-subtitle">Get in touch with emergency responders, support teams, and assistance centers</p>
+                <p class="contact-hero-description">Our contact portal provides multiple channels to connect with emergency services, report incidents, request assistance, or get information about emergency preparedness.</p>
+                
+                <div class="contact-hero-badges">
+                    <div class="hero-badge">
+                        <i class="fas fa-headset"></i>
+                        <span>24/7 Support</span>
+                    </div>
+                    <div class="hero-badge">
+                        <i class="fas fa-clock"></i>
+                        <span>Quick Response</span>
+                    </div>
+                    <div class="hero-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Secure Communication</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Contact Grid -->
+    <section class="emergency-contact-grid">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Immediate Emergency Contacts</h2>
+                <p class="section-subtitle">Direct lines for urgent emergency situations</p>
+            </div>
+            
+            <div class="emergency-contact-cards">
+                <div class="emergency-contact-card critical">
+                    <div class="contact-card-header">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-ambulance"></i>
+                        </div>
+                        <div class="contact-card-status">
+                            <span class="status-indicator active"></span>
+                            <span class="status-text">Available 24/7</span>
+                        </div>
+                    </div>
+                    <h3 class="contact-card-title">Medical Emergency</h3>
+                    <p class="contact-card-desc">For ambulance, medical assistance, and health emergencies</p>
+                    
+                    <div class="contact-card-numbers">
+                        <div class="contact-number-item">
+                            <span class="number-label">Primary Number:</span>
+                            <span class="number-value">108</span>
+                        </div>
+                        <div class="contact-number-item">
+                            <span class="number-label">Backup Number:</span>
+                            <span class="number-value">102</span>
+                        </div>
+                        <div class="contact-number-item">
+                            <span class="number-label">Poison Control:</span>
+                            <span class="number-value">1800-111-111</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card-actions">
+                        <button class="contact-action-btn call-btn">
+                            <i class="fas fa-phone"></i> Call 108 Now
+                        </button>
+                        <button class="contact-action-btn info-btn">
+                            <i class="fas fa-info-circle"></i> More Info
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="emergency-contact-card critical">
+                    <div class="contact-card-header">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <div class="contact-card-status">
+                            <span class="status-indicator active"></span>
+                            <span class="status-text">Available 24/7</span>
+                        </div>
+                    </div>
+                    <h3 class="contact-card-title">Fire & Rescue</h3>
+                    <p class="contact-card-desc">For fire emergencies, rescue operations, and disaster response</p>
+                    
+                    <div class="contact-card-numbers">
+                        <div class="contact-number-item">
+                            <span class="number-label">Fire Department:</span>
+                            <span class="number-value">101</span>
+                        </div>
+                        <div class="contact-number-item">
+                            <span class="number-label">Disaster Management:</span>
+                            <span class="number-value">108</span>
+                        </div>
+                        <div class="contact-number-item">
+                            <span class="number-label">Control Room:</span>
+                            <span class="number-value">1010</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card-actions">
+                        <button class="contact-action-btn call-btn">
+                            <i class="fas fa-phone"></i> Call 101 Now
+                        </button>
+                        <button class="contact-action-btn info-btn">
+                            <i class="fas fa-info-circle"></i> More Info
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="emergency-contact-card critical">
+                    <div class="contact-card-header">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="contact-card-status">
+                            <span class="status-indicator active"></span>
+                            <span class="status-text">Available 24/7</span>
+                        </div>
+                    </div>
+                    <h3 class="contact-card-title">Police Assistance</h3>
+                    <p class="contact-card-desc">For police assistance, crime reporting, and safety emergencies</p>
+                    
+                    <div class="contact-card-numbers">
+                        <div class="contact-number-item">
+                            <span class="number-label">Police Emergency:</span>
+                            <span class="number-value">100</span>
+                        </div>
+                        <div class="contact-number-item">
+                            <span class="number-label">Women Helpline:</span>
+                            <span class="number-value">1091</span>
+                        </div>
+                        <div class="contact-number-item">
+                            <span class="number-label">Child Helpline:</span>
+                            <span class="number-value">1098</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card-actions">
+                        <button class="contact-action-btn call-btn">
+                            <i class="fas fa-phone"></i> Call 100 Now
+                        </button>
+                        <button class="contact-action-btn info-btn">
+                            <i class="fas fa-info-circle"></i> More Info
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="contact-form-wrapper">
+                <div class="form-info">
+                    <h2 class="form-info-title">Send Us a Message</h2>
+                    <p class="form-info-desc">For non-emergency inquiries, service feedback, or general information, please use the contact form below. Our support team typically responds within 24 hours.</p>
+                    
+                    <div class="form-info-features">
+                        <div class="form-feature">
+                            <i class="fas fa-reply"></i>
+                            <div>
+                                <h4>Quick Response</h4>
+                                <p>We aim to respond to all inquiries within 24 hours</p>
+                            </div>
+                        </div>
+                        
+                        <div class="form-feature">
+                            <i class="fas fa-user-shield"></i>
+                            <div>
+                                <h4>Secure & Private</h4>
+                                <p>Your information is protected and kept confidential</p>
+                            </div>
+                        </div>
+                        
+                        <div class="form-feature">
+                            <i class="fas fa-file-alt"></i>
+                            <div>
+                                <h4>Detailed Support</h4>
+                                <p>Provide comprehensive assistance for your queries</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="emergency-notice">
+                        <div class="notice-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="notice-content">
+                            <h4>Emergency Notice</h4>
+                            <p>For immediate emergency assistance, please call the emergency numbers above. This contact form is for non-emergency communication only.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                            <div class="error-message" id="nameError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                            <div class="error-message" id="phoneError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected>Select inquiry type</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="feedback">Service Feedback</option>
+                                <option value="information">Information Request</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="technical">Technical Issue</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="error-message" id="subjectError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Please describe your inquiry in detail"></textarea>
+                            <div class="error-message" id="messageError"></div>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="emergencyCheck" name="emergencyCheck">
+                            <label for="emergencyCheck">This is NOT an emergency situation</label>
+                            <div class="error-message" id="checkError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="form-submit-area">
+                                <button type="submit" class="submit-btn">
+                                    <i class="fas fa-paper-plane"></i> Send Message
+                                </button>
+                                <div class="form-note">
+                                    <i class="fas fa-info-circle"></i> Fields marked with * are required
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-success" id="formSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Message Sent Successfully!</h4>
+                                <p>Thank you for contacting us. We'll get back to you within 24 hours.</p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Regional Contacts -->
+    <section class="regional-contacts">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Regional Emergency Centers</h2>
+                <p class="section-subtitle">Contact information for regional emergency response centers</p>
+            </div>
+            
+            <div class="regional-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="north">North Region</button>
+                    <button class="tab-button" data-tab="south">South Region</button>
+                    <button class="tab-button" data-tab="east">East Region</button>
+                    <button class="tab-button" data-tab="west">West Region</button>
+                </div>
+                
+                <div class="tab-content active" id="north">
+                    <div class="regional-info">
+                        <div class="regional-details">
+                            <h3>North Region Emergency Center</h3>
+                            <p>Covering emergency services for Northern districts and cities</p>
+                            
+                            <div class="regional-contact-info">
+                                <div class="contact-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div>
+                                        <h4>Address</h4>
+                                        <p>Emergency Response Center, Sector 15, North City</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-detail">
+                                    <i class="fas fa-phone"></i>
+                                    <div>
+                                        <h4>Contact Numbers</h4>
+                                        <p>Control Room: 011-2555-5555</p>
+                                        <p>Helpline: 011-2555-5556</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-detail">
+                                    <i class="fas fa-clock"></i>
+                                    <div>
+                                        <h4>Operating Hours</h4>
+                                        <p>24/7 Emergency Services</p>
+                                        <p>Office: 9:00 AM - 6:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="regional-map">
+                            <div class="map-placeholder">
+                                <i class="fas fa-map"></i>
+                                <p>North Region Map</p>
+                                <span>Coverage Area: 15 Districts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="south">
+                    <div class="regional-info">
+                        <div class="regional-details">
+                            <h3>South Region Emergency Center</h3>
+                            <p>Covering emergency services for Southern districts and cities</p>
+                            
+                            <div class="regional-contact-info">
+                                <div class="contact-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div>
+                                        <h4>Address</h4>
+                                        <p>Emergency Response Center, Sector 22, South City</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-detail">
+                                    <i class="fas fa-phone"></i>
+                                    <div>
+                                        <h4>Contact Numbers</h4>
+                                        <p>Control Room: 044-2666-6666</p>
+                                        <p>Helpline: 044-2666-6667</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-detail">
+                                    <i class="fas fa-clock"></i>
+                                    <div>
+                                        <h4>Operating Hours</h4>
+                                        <p>24/7 Emergency Services</p>
+                                        <p>Office: 9:00 AM - 6:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="regional-map">
+                            <div class="map-placeholder">
+                                <i class="fas fa-map"></i>
+                                <p>South Region Map</p>
+                                <span>Coverage Area: 18 Districts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="east">
+                    <div class="regional-info">
+                        <div class="regional-details">
+                            <h3>East Region Emergency Center</h3>
+                            <p>Covering emergency services for Eastern districts and cities</p>
+                            
+                            <div class="regional-contact-info">
+                                <div class="contact-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div>
+                                        <h4>Address</h4>
+                                        <p>Emergency Response Center, Sector 8, East City</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-detail">
+                                    <i class="fas fa-phone"></i>
+                                    <div>
+                                        <h4>Contact Numbers</h4>
+                                        <p>Control Room: 033-2777-7777</p>
+                                        <p>Helpline: 033-2777-7778</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-detail">
+                                    <i class="fas fa-clock"></i>
+                                    <div>
+                                        <h4>Operating Hours</h4>
+                                        <p>24/7 Emergency Services</p>
+                                        <p>Office: 9:00 AM - 6:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="regional-map">
+                            <div class="map-placeholder">
+                                <i class="fas fa-map"></i>
+                                <p>East Region Map</p>
+                                <span>Coverage Area: 12 Districts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="west">
+                    <div class="regional-info">
+                        <div class="regional-details">
+                            <h3>West Region Emergency Center</h3>
+                            <p>Covering emergency services for Western districts and cities</p>
+                            
+                            <div class="regional-contact-info">
+                                <div class="contact-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div>
+                                        <h4>Address</h4>
+                                        <p>Emergency Response Center, Sector 11, West City</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-detail">
+                                    <i class="fas fa-phone"></i>
+                                    <div>
+                                        <h4>Contact Numbers</h4>
+                                        <p>Control Room: 022-2888-8888</p>
+                                        <p>Helpline: 022-2888-8889</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-detail">
+                                    <i class="fas fa-clock"></i>
+                                    <div>
+                                        <h4>Operating Hours</h4>
+                                        <p>24/7 Emergency Services</p>
+                                        <p>Office: 9:00 AM - 6:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="regional-map">
+                            <div class="map-placeholder">
+                                <i class="fas fa-map"></i>
+                                <p>West Region Map</p>
+                                <span>Coverage Area: 20 Districts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="contact-faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Common questions about contacting emergency services</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>When should I use emergency contact numbers vs. the contact form?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Use emergency contact numbers (100, 101, 108, 112) for immediate, life-threatening situations that require urgent response. Use the contact form for non-emergency inquiries, service feedback, information requests, or general questions about emergency services.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How quickly will I receive a response from the contact form?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our support team typically responds to contact form submissions within 24 hours during business days. For urgent matters that are not emergencies, please call the appropriate non-emergency helpline numbers provided in the regional contact sections.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What information should I provide when calling emergency services?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>When calling emergency services, provide: 1) Your exact location, 2) Type of emergency, 3) Number of people involved, 4) Your phone number, 5) Any relevant details about injuries or dangers. Stay on the line until the operator says you can hang up.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I report non-emergency incidents through this portal?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, you can report non-emergency incidents or suspicious activities through our contact form. These reports are forwarded to the appropriate authorities for follow-up. For immediate response to crimes in progress, always call 100 (Police) directly.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is my personal information secure when using the contact form?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, all information submitted through our contact form is encrypted and protected. We adhere to strict privacy policies and only use your information to respond to your inquiry. We never share your personal details with third parties without your consent.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-first-aid"></i>
+                        <h3>Emergency<span>Help</span>Portal</h3>
+                    </div>
+                    <p class="footer-description">Your comprehensive contact point for all emergency services and support. Connecting you with immediate assistance when you need it most.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Contact Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Contact Home</a></li>
+                        <li><a href="#contact-form"><i class="fas fa-chevron-right"></i> Contact Form</a></li>
+                        <li><a href="#regional"><i class="fas fa-chevron-right"></i> Regional Centers</a></li>
+                        <li><a href="#faq"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Emergency Direct</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-ambulance"></i> Ambulance: 108</li>
+                        <li><i class="fas fa-fire"></i> Fire: 101</li>
+                        <li><i class="fas fa-shield-alt"></i> Police: 100</li>
+                        <li><i class="fas fa-phone-alt"></i> Emergency: 112</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Emergency Help Portal. All rights reserved. | Contact Portal Version 2.1</p>
+                <p class="disclaimer">This contact portal is for informational purposes. In actual emergencies, always call official emergency numbers directly.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Emergency Floating Button -->
+    <div class="emergency-float">
+        <button class="float-btn">
+            <i class="fas fa-plus"></i>
+        </button>
+        <div class="float-menu">
+            <a href="tel:108" class="float-item">
+                <i class="fas fa-ambulance"></i>
+                <span>Ambulance</span>
+            </a>
+            <a href="tel:101" class="float-item">
+                <i class="fas fa-fire"></i>
+                <span>Fire</span>
+            </a>
+            <a href="tel:100" class="float-item">
+                <i class="fas fa-shield-alt"></i>
+                <span>Police</span>
+            </a>
+            <a href="#contact-form" class="float-item">
+                <i class="fas fa-envelope"></i>
+                <span>Contact Form</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/contact.js"></script>
+</body>
+</html>
